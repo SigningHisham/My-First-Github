@@ -1,0 +1,25 @@
+.blog{
+    background-color: rgb(255, 255, 95);
+
+}
+h1{
+    text-decoration: underline;
+
+}
+
+.art{
+    border: 20px solid palevioletred;
+    background-color: blanchedalmond;
+    margin: 10px;
+    width: 500px;
+    box-shadow: 10px 70px 10px grey;
+}
+.header{
+    height: 1600px ;
+    background-color:  lightblue;
+    background-image: url('superman.webp');
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+
